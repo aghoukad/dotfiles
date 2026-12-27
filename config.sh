@@ -1,8 +1,6 @@
-#! /bin/bash
+#!/usr/bin/env bash
+# Compatibility wrapper: older clones invoked ./config.sh to install.
+set -euo pipefail
 
-DOTFILES=(.gitconfig .gitignore)
-
-for dotfile in $(echo ${DOTFILES[*]});
-do
-    cp ~/dotfiles/$(echo $dotfile) ~/$(echo $dotfile)
-done
+SCRIPT_DIR="$(cd "$(dirname "${BASH_SOURCE[0]}")" && pwd)"
+exec "${SCRIPT_DIR}/install.sh" "$@"

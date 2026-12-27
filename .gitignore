@@ -1,2 +1,37 @@
-node_modules/
+# Global gitignore for macOS and Linux.
+# Keep this limited to OS metadata, swap/backup files, and editor temps.
+# Project-specific ignores (dependencies, build output, env files) belong in
+# each repository's own .gitignore.
+
+# macOS
 .DS_Store
+.AppleDouble
+.LSOverride
+._*
+.DocumentRevisions-V100
+.fseventsd
+.Spotlight-V100
+.TemporaryItems
+.Trashes
+.VolumeIcon.icns
+.com.apple.timemachine.donotpresent
+.AppleDB
+.AppleDesktop
+Network Trash Folder
+Temporary Items
+.apdisk
+
+# Linux
+.directory
+.Trash-*
+.nfs*
+.fuse_hidden*
+
+# Editor swap, backup, and undo files
+*~
+*.swp
+*.swo
+*.swn
+*.un~
+\#*\#
+.\#*
