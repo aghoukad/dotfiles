@@ -1,7 +1,67 @@
 [user]
 	name = saif-eddine aghoukad
 	email = aghoukad@gmail.com
+
 [core]
 	editor = nano
+	excludesfile = ~/.gitignore
+	pager = less -FRX
+
 [init]
 	defaultBranch = main
+
+[column]
+	ui = auto
+
+[branch]
+	sort = -committerdate
+
+[tag]
+	sort = version:refname
+
+[fetch]
+	prune = true
+	pruneTags = true
+	fsckObjects = true
+
+[pull]
+	rebase = true
+
+[push]
+	default = simple
+	autoSetupRemote = true
+	followTags = true
+
+[rebase]
+	autoStash = true
+	autoSquash = true
+
+[diff]
+	algorithm = histogram
+	colorMoved = default
+	renames = copies
+
+[merge]
+	conflictStyle = zdiff3
+
+[rerere]
+	enabled = true
+	autoupdate = true
+
+[commit]
+	verbose = true
+
+[log]
+	date = iso
+
+[color]
+	ui = auto
+
+[help]
+	autocorrect = prompt
+
+[transfer]
+	fsckObjects = true
+
+[receive]
+	fsckObjects = true
